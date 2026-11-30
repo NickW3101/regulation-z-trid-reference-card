@@ -17,7 +17,9 @@ New loan officers rarely fail on product knowledge. They fail on timing and tole
 ### 2. Closing Disclosure: 3 business days before consummation
 
 - The consumer must **receive** the Closing Disclosure at least **3 business days before consummation**. Mailed disclosures are treated as received 3 business days after mailing, so mailing means sending it 6 business days ahead.
-- A corrected Closing Disclosure restarts a new 3 business day period before consummation if it does any of these three things: changes the annual percentage rate by 1/8 of 1 percent or more (1/4 of 1 percent for certain loans), adds a prepayment penalty, or changes the loan product.
+- A corrected Closing Disclosure restarts a new 3 business day period before consummation in three cases: the annual percentage rate **becomes inaccurate** under § 1026.22, the loan product changes, or a prepayment penalty is added ([§ 1026.19(f)(2)(ii)](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/)).
+- "Inaccurate" means the APR is off by **more than 1/8 of 1 percentage point** in a regular transaction, or more than 1/4 of 1 percentage point in an irregular one (multiple advances, or irregular payment periods or amounts) ([§ 1026.22(a)(2)–(3)](https://www.consumerfinance.gov/rules-policy/regulations/1026/22/)). For mortgage loans, § 1026.22(a)(4) also treats the APR as accurate when it results from a disclosed finance charge that is itself accurate under § 1026.38(o)(2).
+- Worked example from the official commentary: the APR on the Closing Disclosure is 7.00 percent. At closing it will be 7.10 percent, which is still accurate, so you correct the disclosure at or before consummation with no new waiting period. If it will be 7.15 percent, it is inaccurate, so closing waits 3 business days.
 - Other corrections require delivery at or before consummation, with the consumer permitted to inspect the disclosure during the business day before consummation.
 
 ### 3. Tolerance categories: what a fee is allowed to change by
@@ -48,3 +50,9 @@ If a charge exceeds its tolerance, the lender cures the violation by refunding t
 ## How to use this card in training
 
 Walk a new loan officer through one live file and have them find each touchpoint in it: the application date against the Loan Estimate date, the Closing Disclosure receipt date against the closing date, and three fees, one from each tolerance bucket. The card is doing its job when the officer starts checking dates before anyone asks them to.
+
+---
+
+## Sources
+
+Regulation Z (12 CFR Part 1026), as published by the Consumer Financial Protection Bureau. The APR and re-disclosure lines were checked against [§ 1026.19](https://www.consumerfinance.gov/rules-policy/regulations/1026/19/) and [§ 1026.22](https://www.consumerfinance.gov/rules-policy/regulations/1026/22/) on November 30, 2026. Related sections: [§ 1026.23](https://www.consumerfinance.gov/rules-policy/regulations/1026/23/) (right of rescission) and [§ 1026.43](https://www.consumerfinance.gov/rules-policy/regulations/1026/43/) (ability to repay and qualified mortgages).
