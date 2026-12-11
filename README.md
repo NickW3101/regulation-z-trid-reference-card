@@ -1,8 +1,12 @@
 # Regulation Z / TRID Reference Card for New Loan Officers
 
-Built as a teaching card for new loan officers, drawn from mortgage origination and new-home sales experience, including closing 208 regulated mortgages in 2023 across up to 100 concurrent loans.
+I closed 208 regulated mortgages in 2023 with up to 100 loans in process at once. I drew on my mortgage origination and new-home sales experience to write this card for new loan officers.
 
-New loan officers rarely fail on product knowledge. They fail on timing and tolerances: a disclosure sent a day late, a fee that drifted past its tolerance bucket, a closing scheduled inside a waiting period. This card covers the Regulation Z and TRID touchpoints that come up in a purchase loan file, in the order a file moves. It is a training aid, not legal advice, and it is not a substitute for the regulation or your compliance department.
+New loan officers rarely fail on product knowledge. They miss deadlines and fee limits. A disclosure goes out a day late, a fee exceeds its tolerance, or a closing lands inside a waiting period. The card puts the Regulation Z and TRID checks in the order they come up in a purchase loan file. It is a training aid, not legal advice, and it is not a substitute for the regulation or your compliance department.
+
+I train with one page of checks in the order the work happens. I end with a short exercise on a live file. The [field AI enablement kit](https://github.com/NickW3101/field-ai-enablement-kit) uses the same format for AI tools. Give people a job aid and coach them through the first use.
+
+Print the [one-page card](regulation-z-trid-reference-card.pdf) and post it at the loan officer’s desk.
 
 ---
 
@@ -49,7 +53,7 @@ If a charge exceeds its tolerance, the lender cures the violation by refunding t
 
 ## How to use this card in training
 
-Walk a new loan officer through one live file and have them find each touchpoint in it: the application date against the Loan Estimate date, the Closing Disclosure receipt date against the closing date, and three fees, one from each tolerance bucket. The card is doing its job when the officer starts checking dates before anyone asks them to.
+Walk a new loan officer through one live file. Have them compare the application date with the Loan Estimate date and the Closing Disclosure receipt date with the closing date. Have them find three fees, one from each tolerance category. Watch for the officer to start checking dates without a reminder.
 
 ---
 
